@@ -1,4 +1,4 @@
-### Hi, I'm Jie Gao
+### Hi 👋
 
 AI Infrastructure Engineer at **Kling**, working on **GPU kernels (CUDA / Triton)**, **multimodal & diffusion serving**, and **RL post-training infrastructure**.
 
